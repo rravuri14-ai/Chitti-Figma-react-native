@@ -1,5 +1,27 @@
 import { Link } from "react-router";
-import { Search, MapPin, Heart, Hospital, Flame, Calendar, Dumbbell, Stethoscope, Briefcase, Shirt, ChevronRight, Star, Store, SlidersHorizontal, Gift, Sofa, TrendingUp, Sparkles, Building2, LogIn, ChevronDown } from "lucide-react";
+import {
+  Search,
+  MapPin,
+  Heart,
+  Hospital,
+  Flame,
+  Calendar,
+  Dumbbell,
+  Stethoscope,
+  Briefcase,
+  Shirt,
+  ChevronRight,
+  Star,
+  Store,
+  SlidersHorizontal,
+  Gift,
+  Sofa,
+  TrendingUp,
+  Sparkles,
+  Building2,
+  LogIn,
+  ChevronDown,
+} from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { useRef, useEffect, useState } from "react";
 import logoImage from "figma:asset/8743f5b5064230abe49ac98bc30f5433dcb6c165.png";
@@ -21,9 +43,27 @@ const normalCategories = [
 ];
 
 const providers = [
-  { id: 1, name: "Rajesh Plumbing", category: "Plumber", rating: 4.8, distance: "0.8 km" },
-  { id: 2, name: "Kumar Electrical", category: "Electrician", rating: 4.9, distance: "1.2 km" },
-  { id: 3, name: "Singh Carpentry", category: "Carpenter", rating: 4.7, distance: "0.5 km" },
+  {
+    id: 1,
+    name: "Rajesh Plumbing",
+    category: "Plumber",
+    rating: 4.8,
+    distance: "0.8 km",
+  },
+  {
+    id: 2,
+    name: "Kumar Electrical",
+    category: "Electrician",
+    rating: 4.9,
+    distance: "1.2 km",
+  },
+  {
+    id: 3,
+    name: "Singh Carpentry",
+    category: "Carpenter",
+    rating: 4.7,
+    distance: "0.5 km",
+  },
 ];
 
 const recognitions = [
@@ -136,7 +176,11 @@ export function Home() {
       {/* Compact Header */}
       <div className="bg-gradient-to-br from-[#0267ff] to-[#002d79] px-4 py-3 rounded-b-xl relative">
         <div className="flex items-center gap-2">
-          <img src={logoImage} alt="Chitti" className="w-9 h-9 object-contain" />
+          <img
+            src={logoImage}
+            alt="Chitti"
+            className="w-9 h-9 object-contain"
+          />
           <div className="flex-1">
             <h1 className="text-base text-white font-bold">Chitti</h1>
             <div className="flex items-center gap-1 text-white/80 text-xs">
@@ -154,7 +198,9 @@ export function Home() {
             >
               <LogIn className="w-4 h-4 text-white" />
               <span className="text-white text-xs font-semibold">Login</span>
-              <ChevronDown className={`w-3.5 h-3.5 text-white transition-transform ${showLoginDropdown ? 'rotate-180' : ''}`} />
+              <ChevronDown
+                className={`w-3.5 h-3.5 text-white transition-transform ${showLoginDropdown ? "rotate-180" : ""}`}
+              />
             </motion.button>
 
             <AnimatePresence>
@@ -174,7 +220,10 @@ export function Home() {
                     transition={{ duration: 0.2 }}
                     className="absolute right-0 top-full mt-2 bg-white rounded-xl shadow-2xl overflow-hidden z-50 min-w-[180px] border border-gray-100"
                   >
-                    <Link to="/super-admin-dashboard" onClick={() => setShowLoginDropdown(false)}>
+                    <Link
+                      to="/super-admin-dashboard"
+                      onClick={() => setShowLoginDropdown(false)}
+                    >
                       <motion.div
                         whileTap={{ scale: 0.98 }}
                         className="px-4 py-3 hover:bg-[#0267ff]/5 transition-colors border-b border-gray-100"
@@ -183,12 +232,17 @@ export function Home() {
                           <div className="w-8 h-8 bg-gradient-to-br from-[#0267ff] to-[#002d79] rounded-lg flex items-center justify-center">
                             <Star className="w-4 h-4 text-white" />
                           </div>
-                          <span className="text-[#002d79] font-semibold text-sm">Super Admin</span>
+                          <span className="text-[#002d79] font-semibold text-sm">
+                            Super Admin
+                          </span>
                         </div>
                       </motion.div>
                     </Link>
 
-                    <Link to="/franchise-dashboard" onClick={() => setShowLoginDropdown(false)}>
+                    <Link
+                      to="/franchise-dashboard"
+                      onClick={() => setShowLoginDropdown(false)}
+                    >
                       <motion.div
                         whileTap={{ scale: 0.98 }}
                         className="px-4 py-3 hover:bg-[#0267ff]/5 transition-colors border-b border-gray-100"
@@ -197,12 +251,17 @@ export function Home() {
                           <div className="w-8 h-8 bg-gradient-to-br from-[#0267ff] to-[#002d79] rounded-lg flex items-center justify-center">
                             <Building2 className="w-4 h-4 text-white" />
                           </div>
-                          <span className="text-[#002d79] font-semibold text-sm">Franchise</span>
+                          <span className="text-[#002d79] font-semibold text-sm">
+                            Franchise
+                          </span>
                         </div>
                       </motion.div>
                     </Link>
 
-                    <Link to="/affiliate-dashboard" onClick={() => setShowLoginDropdown(false)}>
+                    <Link
+                      to="/affiliate-dashboard"
+                      onClick={() => setShowLoginDropdown(false)}
+                    >
                       <motion.div
                         whileTap={{ scale: 0.98 }}
                         className="px-4 py-3 hover:bg-[#0267ff]/5 transition-colors"
@@ -211,7 +270,9 @@ export function Home() {
                           <div className="w-8 h-8 bg-gradient-to-br from-[#0267ff] to-[#002d79] rounded-lg flex items-center justify-center">
                             <TrendingUp className="w-4 h-4 text-white" />
                           </div>
-                          <span className="text-[#002d79] font-semibold text-sm">Affiliate</span>
+                          <span className="text-[#002d79] font-semibold text-sm">
+                            Affiliate
+                          </span>
                         </div>
                       </motion.div>
                     </Link>
@@ -227,7 +288,9 @@ export function Home() {
         {/* Special Offer - 25% (Revenue Generator) */}
         <div className="px-4">
           <div className="flex items-center justify-between mb-1 px-1">
-            <span className="text-[10px] text-gray-400 font-medium">Sponsored</span>
+            <span className="text-[10px] text-gray-400 font-medium">
+              Sponsored
+            </span>
           </div>
           <Link to="/offer/1">
             <motion.div
@@ -249,7 +312,9 @@ export function Home() {
                     <div className="inline-block bg-yellow-400 text-[#002d79] px-2.5 py-0.5 rounded-full text-xs font-bold mb-1.5">
                       LIMITED TIME
                     </div>
-                    <h3 className="text-white font-bold text-lg mb-1">Special Offer!</h3>
+                    <h3 className="text-white font-bold text-lg mb-1">
+                      Special Offer!
+                    </h3>
                     <p className="text-white/90 text-sm">
                       Get 20% off on your first service booking
                     </p>
@@ -264,7 +329,9 @@ export function Home() {
                     whileHover={{ scale: 1.05 }}
                     className="bg-white px-5 py-2.5 rounded-xl shadow-lg"
                   >
-                    <span className="text-[#0267ff] font-bold text-sm">Claim Now</span>
+                    <span className="text-[#0267ff] font-bold text-sm">
+                      Claim Now
+                    </span>
                   </motion.div>
                 </div>
               </div>
@@ -301,25 +368,38 @@ export function Home() {
         <div className="mb-4">
           <div className="px-4 flex items-center gap-2 mb-2">
             <TrendingUp className="w-4 h-4 text-[#0267ff]" />
-            <h2 className="text-sm text-[#002d79] font-bold">Trending Categories</h2>
+            <h2 className="text-sm text-[#002d79] font-bold">
+              Trending Categories
+            </h2>
           </div>
           <div
             ref={trendingScrollRef}
             className="flex gap-4 overflow-x-auto scrollbar-hide px-4"
-            style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
-            {[...trendingCategories, ...trendingCategories, ...trendingCategories].map((category, index) => (
+            {[
+              ...trendingCategories,
+              ...trendingCategories,
+              ...trendingCategories,
+            ].map((category, index) => (
               <Link key={`trending-${index}`} to="/categories">
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: index * 0.02, duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
+                  transition={{
+                    delay: index * 0.02,
+                    duration: 0.3,
+                    ease: [0.4, 0, 0.2, 1],
+                  }}
                   whileTap={{ scale: 0.95 }}
                   whileHover={{ scale: 1.05 }}
                   className="flex flex-col items-center gap-2 min-w-[68px] max-w-[68px]"
                 >
                   <div className="w-[68px] h-[68px] bg-gradient-to-br from-[#0267ff] to-[#002d79] rounded-xl flex items-center justify-center shadow-md hover:shadow-lg transition-shadow">
-                    <category.icon className="w-9 h-9 text-white" strokeWidth={2} />
+                    <category.icon
+                      className="w-9 h-9 text-white"
+                      strokeWidth={2}
+                    />
                   </div>
                   <span className="text-xs text-[#002d79] text-center leading-tight font-semibold">
                     {category.name}
@@ -335,7 +415,10 @@ export function Home() {
           <div className="px-4 flex items-center gap-2 mb-2">
             <Sparkles className="w-4 h-4 text-[#0267ff]" />
             <h2 className="text-sm text-[#002d79] font-bold">All Categories</h2>
-            <Link to="/categories" className="ml-auto flex items-center gap-1 text-[#0267ff] font-medium text-xs">
+            <Link
+              to="/categories"
+              className="ml-auto flex items-center gap-1 text-[#0267ff] font-medium text-xs"
+            >
               <span>View All</span>
               <ChevronRight className="w-4 h-4" />
             </Link>
@@ -343,20 +426,31 @@ export function Home() {
           <div
             ref={normalScrollRef}
             className="flex gap-4 overflow-x-auto scrollbar-hide px-4"
-            style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
-            {[...normalCategories, ...normalCategories, ...normalCategories].map((category, index) => (
+            {[
+              ...normalCategories,
+              ...normalCategories,
+              ...normalCategories,
+            ].map((category, index) => (
               <Link key={`normal-${index}`} to="/categories">
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: index * 0.02, duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
+                  transition={{
+                    delay: index * 0.02,
+                    duration: 0.3,
+                    ease: [0.4, 0, 0.2, 1],
+                  }}
                   whileTap={{ scale: 0.95 }}
                   whileHover={{ scale: 1.05 }}
                   className="flex flex-col items-center gap-2 min-w-[68px] max-w-[68px]"
                 >
                   <div className="w-[68px] h-[68px] bg-[#0267ff] rounded-xl flex items-center justify-center shadow-md hover:shadow-lg transition-shadow">
-                    <category.icon className="w-9 h-9 text-white" strokeWidth={2} />
+                    <category.icon
+                      className="w-9 h-9 text-white"
+                      strokeWidth={2}
+                    />
                   </div>
                   <span className="text-xs text-[#002d79] text-center leading-tight font-semibold">
                     {category.name}
@@ -371,7 +465,9 @@ export function Home() {
       {/* Promote Your Business Banner - Home Page Only */}
       <div className="px-4 py-2">
         <div className="flex items-center justify-between mb-1 px-1">
-          <span className="text-[10px] text-gray-400 font-medium">Sponsored</span>
+          <span className="text-[10px] text-gray-400 font-medium">
+            Sponsored
+          </span>
         </div>
         <Link to="/business-promotion">
           <motion.div
@@ -383,8 +479,12 @@ export function Home() {
                 <Sparkles className="w-7 h-7 text-white" />
               </div>
               <div className="flex-1">
-                <h3 className="text-white font-bold text-base mb-1">Promote Your Business</h3>
-                <p className="text-white/90 text-sm">In-app ads to connect with locals</p>
+                <h3 className="text-white font-bold text-base mb-1">
+                  Promote Your Business
+                </h3>
+                <p className="text-white/90 text-sm">
+                  In-app ads to connect with locals
+                </p>
               </div>
               <ChevronRight className="w-6 h-6 text-white/80 flex-shrink-0" />
             </div>
@@ -415,7 +515,9 @@ export function Home() {
                   <div
                     key={index}
                     className={`w-1 h-1 rounded-full transition-all ${
-                      index === currentRecognition ? "w-2 bg-yellow-600" : "bg-yellow-400"
+                      index === currentRecognition
+                        ? "w-2 bg-yellow-600"
+                        : "bg-yellow-400"
                     }`}
                   />
                 ))}
@@ -436,7 +538,8 @@ export function Home() {
                     <div className="absolute -top-0.5 -right-0.5 w-4 h-4 bg-yellow-400 rounded-full flex items-center justify-center border border-white">
                       <span className="text-[9px]">🏆</span>
                     </div>
-                    {recognitions[currentRecognition].status === "available" && (
+                    {recognitions[currentRecognition].status ===
+                      "available" && (
                       <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-green-500 rounded-full border border-white" />
                     )}
                   </div>
@@ -445,7 +548,8 @@ export function Home() {
                       <h4 className="text-[#002d79] font-bold text-xs truncate">
                         {recognitions[currentRecognition].name}
                       </h4>
-                      {recognitions[currentRecognition].status === "available" && (
+                      {recognitions[currentRecognition].status ===
+                        "available" && (
                         <span className="bg-green-100 text-green-700 px-1.5 py-0.5 rounded-full text-[10px] font-semibold flex-shrink-0">
                           Free
                         </span>
@@ -469,7 +573,9 @@ export function Home() {
                     </div>
                   </div>
                   <div className="bg-[#0267ff] px-2.5 py-1 rounded-lg flex-shrink-0">
-                    <span className="text-white font-semibold text-[10px]">Book</span>
+                    <span className="text-white font-semibold text-[10px]">
+                      Book
+                    </span>
                   </div>
                 </div>
               </motion.div>
